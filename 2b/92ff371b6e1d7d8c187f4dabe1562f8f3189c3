@@ -1,0 +1,14 @@
+holidays/countries/india.py
+  h_19d26de7903b3a 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2b92ff371b6e1d7d8c187f4dabe1562f8f3189c3",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
