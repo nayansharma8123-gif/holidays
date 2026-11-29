@@ -1,0 +1,23 @@
+holidays/countries/india.py
+  h_19d26de7903b3a 266
+  h_19d26de7903b3a 267-279
+README.md
+  h_19d26de7903b3a 891
+scripts/generate_site_assets.py
+  h_19d26de7903b3a 98
+holidays/locale/or/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 1-1105
+tests/countries/test_india.py
+  h_19d26de7903b3a 4247-4418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4df240a5d69bffda040d73204b2206f67ddd82bc",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
