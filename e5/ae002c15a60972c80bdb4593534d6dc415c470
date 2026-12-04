@@ -1,0 +1,49 @@
+tests/countries/test_india.py
+  h_19d26de7903b3a 961,970,982-999,1052-1058,2522,2524,2530-2532
+  h_19d26de7903b3a 1059-1060,2520,2523,2525,2533-2534
+holidays/countries/india.py
+  h_19d26de7903b3a 1187,1506-1508
+holidays/groups/hindu.py
+  h_19d26de7903b3a 617,619,621-622,624,628
+  h_19d26de7903b3a 602,604,606-608,610,614
+holidays/calendars/hindu.py
+  h_19d26de7903b3a 212,230,1442,1447,1467,1470
+holidays/locale/bn/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/en_IN/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,249
+holidays/locale/en_US/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,249
+holidays/locale/gu/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,249
+holidays/locale/hi/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,249
+holidays/locale/kn/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/ml/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/mr/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/pa/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/ta/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+holidays/locale/te/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,20,248
+snapshots/countries/IN_KA.json
+  h_19d26de7903b3a 1348,1517,1678,1796,1828,2083,2417,2470,2528,2582,2641,2693,2746,2804,2856
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e5ae002c15a60972c80bdb4593534d6dc415c470",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    },
+    "h_578feb921d644c": {
+      "author": "NAYAN SHARMA <nayansharma8123@gmail.com>"
+    }
+  }
+}
