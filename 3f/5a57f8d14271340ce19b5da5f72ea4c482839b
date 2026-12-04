@@ -1,0 +1,19 @@
+holidays/calendars/hindu.py
+  h_19d26de7903b3a 230,1447
+holidays/countries/india.py
+  h_19d26de7903b3a 1506
+  h_19d26de7903b3a 1507
+snapshots/countries/IN_KA.json
+  h_19d26de7903b3a 1516,1518,1828
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3f5a57f8d14271340ce19b5da5f72ea4c482839b",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
