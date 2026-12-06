@@ -1,0 +1,16 @@
+holidays/locale/ur_PK/LC_MESSAGES/IN.po
+  h_19d26de7903b3a 17,101,381
+tests/countries/test_india.py
+  h_19d26de7903b3a 5095,5109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6592cf5b7939421d3bdbbdf03577e8bff89865c",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
