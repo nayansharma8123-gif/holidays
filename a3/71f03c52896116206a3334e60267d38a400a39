@@ -1,0 +1,20 @@
+tests/countries/test_bahrain.py
+  h_19d26de7903b3a 226-244
+holidays/locale/kn/LC_MESSAGES/BH.po
+  h_19d26de7903b3a 1-65
+README.md
+  h_19d26de7903b3a 296
+holidays/countries/bahrain.py
+  h_19d26de7903b3a 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a371f03c52896116206a3334e60267d38a400a39",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
