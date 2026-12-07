@@ -1,0 +1,24 @@
+README.md
+  h_19d26de7903b3a 1577,2199
+holidays/countries/singapore.py
+  h_19d26de7903b3a 73
+holidays/locale/kn/LC_MESSAGES/SG.po
+  h_19d26de7903b3a 1-107
+holidays/locale/kn/LC_MESSAGES/XSES.po
+  h_19d26de7903b3a 1-45
+tests/countries/test_singapore.py
+  h_19d26de7903b3a 454-473
+tests/financial/test_singapore_exchange.py
+  h_19d26de7903b3a 121-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0b6c324665fb0081ccbacbd8b71ef1aa1dced82",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
