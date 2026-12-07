@@ -1,0 +1,16 @@
+tests/countries/test_bangladesh.py
+  h_19d26de7903b3a 318
+holidays/locale/kn/LC_MESSAGES/BD.po
+  h_19d26de7903b3a 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69f26bf5e4add47822fc78a629e3ba6946aa924c",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
