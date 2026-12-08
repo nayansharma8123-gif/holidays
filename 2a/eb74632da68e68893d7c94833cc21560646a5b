@@ -1,0 +1,20 @@
+holidays/locale/kn/LC_MESSAGES/OM.po
+  h_19d26de7903b3a 1-65
+tests/countries/test_oman.py
+  h_19d26de7903b3a 291-310
+README.md
+  h_19d26de7903b3a 1346
+holidays/countries/oman.py
+  h_19d26de7903b3a 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2aeb74632da68e68893d7c94833cc21560646a5b",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
