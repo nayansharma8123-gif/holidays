@@ -1,0 +1,17 @@
+holidays/locale/kn/LC_MESSAGES/XSES.po
+  h_19d26de7903b3a 33
+tests/financial/test_singapore_exchange.py
+  h_19d26de7903b3a 154,166,171
+  h_19d26de7903b3a 152-153,155,164-165,167,169-170,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fb812f8b254df33aae9b24df7c45e8266272b44d",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
