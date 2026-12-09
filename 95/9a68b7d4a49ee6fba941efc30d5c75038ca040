@@ -1,0 +1,21 @@
+README.md
+  h_19d26de7903b3a 1010
+holidays/countries/kuwait.py
+  h_19d26de7903b3a 66
+holidays/locale/kn/LC_MESSAGES/KW.po
+  h_19d26de7903b3a 1-77
+tests/countries/test_kuwait.py
+  h_19d26de7903b3a 306-328
+  h_19d26de7903b3a 329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "959a68b7d4a49ee6fba941efc30d5c75038ca040",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
