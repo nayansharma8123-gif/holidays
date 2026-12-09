@@ -1,0 +1,20 @@
+holidays/locale/kn/LC_MESSAGES/KE.po
+  h_19d26de7903b3a 1-143
+README.md
+  h_19d26de7903b3a 989
+tests/countries/test_kenya.py
+  h_19d26de7903b3a 351-371
+holidays/countries/kenya.py
+  h_19d26de7903b3a 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ca6258066233ba08845089f9a6babe1139c8c27",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
