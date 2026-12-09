@@ -1,0 +1,20 @@
+README.md
+  h_19d26de7903b3a 1157
+holidays/countries/mauritius.py
+  h_19d26de7903b3a 67
+holidays/locale/kn/LC_MESSAGES/MU.po
+  h_19d26de7903b3a 1-111
+tests/countries/test_mauritius.py
+  h_19d26de7903b3a 361-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "51bae9cbee4d4d1108b5e436b2b0dd4290b4e610",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
