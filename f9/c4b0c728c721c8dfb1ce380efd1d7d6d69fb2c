@@ -1,0 +1,25 @@
+tests/countries/test_united_arab_emirates.py
+  h_19d26de7903b3a 242-259
+  h_19d26de7903b3a 260
+holidays/locale/kn/LC_MESSAGES/XDFM.po
+  h_19d26de7903b3a 1-36
+holidays/locale/kn/LC_MESSAGES/AE.po
+  h_19d26de7903b3a 1-85
+README.md
+  h_19d26de7903b3a 1815,2024
+tests/financial/test_dubai_financial_market.py
+  h_19d26de7903b3a 136-153
+holidays/countries/united_arab_emirates.py
+  h_19d26de7903b3a 72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f9c4b0c728c721c8dfb1ce380efd1d7d6d69fb2c",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
