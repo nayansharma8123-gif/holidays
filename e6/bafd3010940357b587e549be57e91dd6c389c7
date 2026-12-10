@@ -1,0 +1,16 @@
+holidays/locale/kn/LC_MESSAGES/KH.po
+  h_19d26de7903b3a 74,101
+tests/countries/test_cambodia.py
+  h_19d26de7903b3a 393,400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e6bafd3010940357b587e549be57e91dd6c389c7",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
