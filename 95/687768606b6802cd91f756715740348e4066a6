@@ -1,0 +1,26 @@
+tests/financial/test_philippine_stock_exchange.py
+  h_19d26de7903b3a 204-225
+  h_19d26de7903b3a 226
+README.md
+  h_19d26de7903b3a 1402,2178
+holidays/locale/kn/LC_MESSAGES/XPHS.po
+  h_19d26de7903b3a 1-65
+holidays/locale/kn/LC_MESSAGES/PH.po
+  h_19d26de7903b3a 1-141
+tests/countries/test_philippines.py
+  h_19d26de7903b3a 589-617
+  h_19d26de7903b3a 618
+holidays/countries/philippines.py
+  h_19d26de7903b3a 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "95687768606b6802cd91f756715740348e4066a6",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
