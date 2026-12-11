@@ -1,0 +1,25 @@
+holidays/locale/kn/LC_MESSAGES/XJSE.po
+  h_19d26de7903b3a 1-41
+tests/financial/test_johannesburg_stock_exchange.py
+  h_19d26de7903b3a 153-176
+  h_19d26de7903b3a 177
+tests/countries/test_south_africa.py
+  h_19d26de7903b3a 385-403
+README.md
+  h_19d26de7903b3a 1619,2094
+holidays/locale/kn/LC_MESSAGES/ZA.po
+  h_19d26de7903b3a 1-161
+holidays/countries/south_africa.py
+  h_19d26de7903b3a 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d412e90c45bb73532b795935bcb8ca985eccea0",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
