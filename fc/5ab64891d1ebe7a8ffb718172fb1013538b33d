@@ -1,0 +1,20 @@
+tests/countries/test_guyana.py
+  h_19d26de7903b3a 331-350
+README.md
+  h_19d26de7903b3a 842
+holidays/countries/guyana.py
+  h_19d26de7903b3a 76
+holidays/locale/kn/LC_MESSAGES/GY.po
+  h_19d26de7903b3a 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc5ab64891d1ebe7a8ffb718172fb1013538b33d",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
