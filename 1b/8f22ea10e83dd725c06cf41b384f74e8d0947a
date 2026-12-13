@@ -1,0 +1,21 @@
+README.md
+  h_19d26de7903b3a 695
+tests/countries/test_fiji.py
+  h_19d26de7903b3a 414-432
+  h_19d26de7903b3a 433
+holidays/locale/kn/LC_MESSAGES/FJ.po
+  h_19d26de7903b3a 1-95
+holidays/countries/fiji.py
+  h_19d26de7903b3a 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b8f22ea10e83dd725c06cf41b384f74e8d0947a",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
