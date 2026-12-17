@@ -1,0 +1,21 @@
+holidays/locale/kn/LC_MESSAGES/YE.po
+  h_19d26de7903b3a 1-91
+holidays/countries/yemen.py
+  h_19d26de7903b3a 48
+tests/countries/test_yemen.py
+  h_19d26de7903b3a 366-390
+  h_19d26de7903b3a 391
+README.md
+  h_19d26de7903b3a 1906
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "478f9b4814a040f6834c9686ecdf67d8d8bfd617",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
