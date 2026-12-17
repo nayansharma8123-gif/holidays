@@ -1,0 +1,26 @@
+README.md
+  h_19d26de7903b3a 1437,2220
+holidays/locale/kn/LC_MESSAGES/QA.po
+  h_19d26de7903b3a 1-61
+tests/countries/test_qatar.py
+  h_19d26de7903b3a 218-231
+  h_19d26de7903b3a 232
+tests/financial/test_qatar_stock_exchange.py
+  h_19d26de7903b3a 223-240
+  h_19d26de7903b3a 241
+holidays/locale/kn/LC_MESSAGES/DSMD.po
+  h_19d26de7903b3a 1-48
+holidays/countries/qatar.py
+  h_19d26de7903b3a 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aef4a544d566a045211a3dd933e1fd1eac8c38b9",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
