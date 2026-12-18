@@ -1,0 +1,16 @@
+holidays/locale/kn/LC_MESSAGES/BT.po
+  h_19d26de7903b3a 89,97
+tests/countries/test_bhutan.py
+  h_19d26de7903b3a 336,341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0f923a72020af775cadc3d739fd0ce5fa3cf183",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
