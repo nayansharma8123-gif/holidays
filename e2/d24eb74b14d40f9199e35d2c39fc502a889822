@@ -1,0 +1,28 @@
+README.md
+  h_19d26de7903b3a 2182-2188
+holidays/financial/__init__.py
+  h_19d26de7903b3a 80
+holidays/financial/nasdaq_vilnius.py
+  h_19d26de7903b3a 1-60
+holidays/locale/en_US/LC_MESSAGES/XLIT.po
+  h_19d26de7903b3a 1-40
+holidays/locale/lt/LC_MESSAGES/XLIT.po
+  h_19d26de7903b3a 1-40
+holidays/locale/uk/LC_MESSAGES/XLIT.po
+  h_19d26de7903b3a 1-40
+holidays/registry.py
+  h_19d26de7903b3a 334
+tests/financial/test_nasdaq_vilnius.py
+  h_19d26de7903b3a 1-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e2d24eb74b14d40f9199e35d2c39fc502a889822",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
