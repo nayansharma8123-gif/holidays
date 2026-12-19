@@ -1,0 +1,25 @@
+README.md
+  h_19d26de7903b3a 898,2087
+tests/countries/test_indonesia.py
+  h_19d26de7903b3a 609-633
+holidays/countries/indonesia.py
+  h_19d26de7903b3a 61
+tests/financial/test_indonesia_stock_exchange.py
+  h_19d26de7903b3a 291-319
+  h_19d26de7903b3a 320
+holidays/locale/kn/LC_MESSAGES/ID.po
+  h_19d26de7903b3a 1-199
+holidays/locale/kn/LC_MESSAGES/XIDX.po
+  h_19d26de7903b3a 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b2efbf72077c1d35c60295dc02cff35187d249d",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
