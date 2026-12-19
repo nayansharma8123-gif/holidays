@@ -1,0 +1,21 @@
+tests/countries/test_algeria.py
+  h_19d26de7903b3a 390-413
+  h_19d26de7903b3a 414
+holidays/countries/algeria.py
+  h_19d26de7903b3a 55
+README.md
+  h_19d26de7903b3a 198
+holidays/locale/kn/LC_MESSAGES/DZ.po
+  h_19d26de7903b3a 1-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3678d5bdef14b86c1c71c2d382f4c38f9025205b",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
