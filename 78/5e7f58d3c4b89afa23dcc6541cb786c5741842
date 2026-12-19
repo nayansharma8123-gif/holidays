@@ -1,0 +1,20 @@
+README.md
+  h_19d26de7903b3a 1297
+holidays/locale/kn/LC_MESSAGES/NG.po
+  h_19d26de7903b3a 1-111
+tests/countries/test_nigeria.py
+  h_19d26de7903b3a 254-272
+holidays/countries/nigeria.py
+  h_19d26de7903b3a 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "785e7f58d3c4b89afa23dcc6541cb786c5741842",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
