@@ -1,0 +1,21 @@
+holidays/locale/kn/LC_MESSAGES/GH.po
+  h_19d26de7903b3a 1-109
+README.md
+  h_19d26de7903b3a 765
+holidays/countries/ghana.py
+  h_19d26de7903b3a 67
+tests/countries/test_ghana.py
+  h_19d26de7903b3a 323-342
+  h_19d26de7903b3a 343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a5050db5b18147a29a7fd9daa73e5bb1063a8bb",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
