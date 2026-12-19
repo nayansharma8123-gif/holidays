@@ -1,0 +1,20 @@
+README.md
+  h_19d26de7903b3a 457
+tests/countries/test_cameroon.py
+  h_19d26de7903b3a 232-247
+holidays/locale/kn/LC_MESSAGES/CM.po
+  h_19d26de7903b3a 1-91
+holidays/countries/cameroon.py
+  h_19d26de7903b3a 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "857ad69a395f76c59bf1d9607243e1b0e144e0e4",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
