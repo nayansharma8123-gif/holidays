@@ -1,0 +1,26 @@
+holidays/locale/kn/LC_MESSAGES/XJPX.po
+  h_19d26de7903b3a 1-36
+tests/countries/test_japan.py
+  h_19d26de7903b3a 633-655
+  h_19d26de7903b3a 656
+tests/financial/test_japan_exchange.py
+  h_19d26de7903b3a 124-149
+  h_19d26de7903b3a 150
+README.md
+  h_19d26de7903b3a 961,2094
+holidays/locale/kn/LC_MESSAGES/JP.po
+  h_19d26de7903b3a 1-128
+holidays/countries/japan.py
+  h_19d26de7903b3a 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d422bb412b68b9fcdeaa1faa39fe0cbe3dbb77dc",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
