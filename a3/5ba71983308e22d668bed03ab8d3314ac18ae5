@@ -1,0 +1,18 @@
+tests/countries/test_indonesia.py
+  h_19d26de7903b3a 613-614,620,627,630
+holidays/locale/kn/LC_MESSAGES/ID.po
+  h_19d26de7903b3a 38,43,71,75,91,103,107,123,159
+tests/financial/test_indonesia_stock_exchange.py
+  h_19d26de7903b3a 295,297,300,311-312,315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a35ba71983308e22d668bed03ab8d3314ac18ae5",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
