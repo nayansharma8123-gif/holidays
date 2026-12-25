@@ -1,0 +1,14 @@
+holidays/locale/kn/LC_MESSAGES/JP.po
+  h_19d26de7903b3a 112,116,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "99b6961f1cbaf81d6ce6b7625102c1ef51d83075",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
