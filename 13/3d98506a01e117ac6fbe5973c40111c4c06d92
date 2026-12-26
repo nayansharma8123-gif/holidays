@@ -1,0 +1,21 @@
+tests/countries/test_lesotho.py
+  h_19d26de7903b3a 154-168
+  h_19d26de7903b3a 169
+holidays/locale/kn/LC_MESSAGES/LS.po
+  h_19d26de7903b3a 1-88
+holidays/countries/lesotho.py
+  h_19d26de7903b3a 31
+README.md
+  h_19d26de7903b3a 1045
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "133d98506a01e117ac6fbe5973c40111c4c06d92",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
