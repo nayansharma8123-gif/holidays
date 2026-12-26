@@ -1,0 +1,21 @@
+holidays/countries/botswana.py
+  h_19d26de7903b3a 39
+holidays/locale/kn/LC_MESSAGES/BW.po
+  h_19d26de7903b3a 1-101
+tests/countries/test_botswana.py
+  h_19d26de7903b3a 289-307
+  h_19d26de7903b3a 287-288
+README.md
+  h_19d26de7903b3a 380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b0822b241941d4c47adad9d2e865e50b40403608",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
