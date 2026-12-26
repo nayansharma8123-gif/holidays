@@ -1,0 +1,20 @@
+tests/countries/test_zambia.py
+  h_19d26de7903b3a 340-363
+holidays/countries/zambia.py
+  h_19d26de7903b3a 50
+README.md
+  h_19d26de7903b3a 1913
+holidays/locale/kn/LC_MESSAGES/ZM.po
+  h_19d26de7903b3a 1-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9aa57dc15f824e4d198041f2c42c1f90e71b7b69",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
