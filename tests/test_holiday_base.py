@@ -830,6 +830,13 @@ class TestEqualityInequality(TestCase):
         self.assertFalse(hb_2 == hb_3)
         self.assertFalse(hb_3 == hb_2)
 
+        # Requested categories are compared even if no holidays were generated.
+        hb_10 = CountryStub1(categories=PUBLIC)
+        hb_11 = CountryStub1(categories=SCHOOL)
+        self.assertEqual(hb_10, CountryStub1())  # PUBLIC is the default category.
+        self.assertFalse(hb_10 == hb_11)
+        self.assertFalse(hb_11 == hb_10)
+
     def test_ne(self):
         hb_1 = CountryStub1()
         hb_2 = CountryStub2()
@@ -863,6 +870,11 @@ class TestEqualityInequality(TestCase):
         hb_9 = CountryStub1(years=2014, language="fr")
         self.assertNotEqual(hb_8, hb_9)
         self.assertNotEqual(hb_9, hb_8)
+
+        hb_10 = CountryStub1(categories=PUBLIC)
+        hb_11 = CountryStub1(categories=SCHOOL)
+        self.assertNotEqual(hb_10, hb_11)
+        self.assertNotEqual(hb_11, hb_10)
 
         # Use assertFalse instead of assertEqual in order to check "!=" explicitly.
         self.assertFalse(hb_1 != hb_1)
@@ -2253,7 +2265,7 @@ class TestStr(TestCase):
 
         self.assertEqual(
             str(hb),
-            "{'country': CS1, 'expand': True, 'language': None, "
+            "{'categories': {'public'}, 'country': CS1, 'expand': True, 'language': None, "
             "'market': None, 'observed': True, 'subdiv': None, "
             "'years': set()}",
         )
@@ -2271,7 +2283,7 @@ class TestStr(TestCase):
     def test_market(self):
         self.assertEqual(
             str(MarketStub1()),
-            "{'country': None, 'expand': True, 'language': None, "
+            "{'categories': {'public'}, 'country': None, 'expand': True, 'language': None, "
             "'market': MS1, 'observed': True, 'subdiv': None, "
             "'years': set()}",
         )
