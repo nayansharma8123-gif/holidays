@@ -25,6 +25,7 @@ class TestJamaica(CommonCountryTests, TestCase):
         dts = (
             "2010-12-27",
             "2021-12-27",
+            "2027-12-27",
         )
         self.assertHoliday(dts)
         self.assertNoNonObservedHoliday(dts)

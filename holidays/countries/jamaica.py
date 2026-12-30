@@ -99,4 +99,5 @@ class JamaicaStaticHolidays:
     special_public_holidays_observed = {
         2010: (DEC, 27, boxing_day),
         2021: (DEC, 27, boxing_day),
+        2027: (DEC, 27, boxing_day),
     }
