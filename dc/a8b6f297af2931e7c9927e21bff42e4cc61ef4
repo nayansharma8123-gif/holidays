@@ -1,0 +1,16 @@
+tests/countries/test_jamaica.py
+  h_19d26de7903b3a 28
+holidays/countries/jamaica.py
+  h_19d26de7903b3a 102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dca8b6f297af2931e7c9927e21bff42e4cc61ef4",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
