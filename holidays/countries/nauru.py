@@ -10,7 +10,8 @@
 #  Website: https://github.com/vacanza/holidays
 #  License: MIT (see LICENSE file)
 
-from holidays.groups import ChristianHolidays, InternationalHolidays
+from holidays.calendars.gregorian import JUN
+from holidays.groups import ChristianHolidays, InternationalHolidays, StaticHolidays
 from holidays.helpers import tr
 from holidays.observed_holiday_base import (
     ObservedHolidayBase,
@@ -19,7 +20,7 @@ from holidays.observed_holiday_base import (
 )
 
 
-class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
+class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays, StaticHolidays):
     """Nauru holidays.
 
     References:
@@ -37,6 +38,8 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
         * [RONPHOS Handover Day 2018](https://web.archive.org/web/20250613095226/https://ronlaw.gov.nr/assets/docs/gazettes/2018/06/Gazette%20No.%20102%20(29%20June%202018).pdf)
         * [Ibumin Earoeni Day 2019](https://web.archive.org/web/20250613095413/https://ronlaw.gov.nr/assets/docs/gazettes/2019/08/Gazette%20No.%20139%20(12%20August%202019).pdf)
         * [Sir Hammer DeRoburt Day 2020](https://web.archive.org/web/20250614102647/https://ronlaw.gov.nr/assets/docs/gazettes/2020/09/Gazette%20No.%20171%20(10%20September%202020).pdf)
+        * [Remembrance Day 2025](https://web.archive.org/web/20250710074059/http://naurugov.nr/media/205339/gazette-258-25.pdf)
+        * [Public Holidays 2026](https://web.archive.org/web/20260816070544/http://naurugov.nr/media/218544/gazette_07-26.pdf)
     """
 
     country = "NR"
@@ -50,6 +53,7 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
     def __init__(self, *args, **kwargs):
         ChristianHolidays.__init__(self)
         InternationalHolidays.__init__(self)
+        StaticHolidays.__init__(self, NauruStaticHolidays)
         kwargs.setdefault("observed_rule", SAT_SUN_TO_NEXT_MON)
         super().__init__(*args, **kwargs)
 
@@ -84,6 +88,10 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
 
         # Constitution Day.
         self._add_observed(self._add_holiday_may_17(tr("Constitution Day")))
+
+        if self._year >= 2026:
+            # Remembrance Day.
+            self._add_observed(self._add_holiday_jun_29(tr("Remembrance Day")))
 
         if self._year >= 2018:
             # RONPHOS Handover.
@@ -126,3 +134,10 @@ class NR(Nauru):
 
 class NRU(Nauru):
     pass
+
+
+class NauruStaticHolidays:
+    special_public_holidays = {
+        # Remembrance Day.
+        2025: (JUN, 30, tr("Remembrance Day")),
+    }
