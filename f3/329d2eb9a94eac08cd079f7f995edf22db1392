@@ -1,0 +1,16 @@
+holidays/holiday_base.py
+  h_19d26de7903b3a 763-772
+tests/test_holiday_base.py
+  h_19d26de7903b3a 833-839,874-878,2268,2286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f3329d2eb9a94eac08cd079f7f995edf22db1392",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
