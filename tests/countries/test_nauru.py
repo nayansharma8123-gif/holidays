@@ -197,6 +197,18 @@ class TestNauru(CommonCountryTests, TestCase):
         self.assertHolidayName(f"{name} (observed)", obs_dts)
         self.assertNoNonObservedHoliday(obs_dts)
 
+    def test_remembrance_day(self):
+        name = "Remembrance Day"
+        self.assertHolidayName(name, "2025-06-30")
+        self.assertHolidayName(name, (f"{year}-06-29" for year in range(2026, self.end_year)))
+        self.assertNoHolidayName(name, range(self.start_year, 2025))
+        obs_dts = (
+            "2030-07-01",
+            "2031-06-30",
+            "2036-06-30",
+        )
+        self.assertHolidayName(f"{name} (observed)", obs_dts)
+
     def test_2024(self):
         self.assertHolidaysInYear(
             2024,
@@ -230,6 +242,7 @@ class TestNauru(CommonCountryTests, TestCase):
             ("2025-04-22", "Easter Tuesday"),
             ("2025-05-17", "Constitution Day"),
             ("2025-05-19", "Constitution Day (observed)"),
+            ("2025-06-30", "Remembrance Day"),
             ("2025-07-01", "RONPHOS Handover"),
             ("2025-08-19", "Ibumin Earoeni Day"),
             ("2025-09-25", "Sir Hammer DeRoburt Day"),
@@ -253,6 +266,7 @@ class TestNauru(CommonCountryTests, TestCase):
             ("2025-04-22", "Easter Tuesday"),
             ("2025-05-17", "Constitution Day"),
             ("2025-05-19", "Constitution Day (observed)"),
+            ("2025-06-30", "Remembrance Day"),
             ("2025-07-01", "RONPHOS Handover"),
             ("2025-08-19", "Ibumin Earoeni Day"),
             ("2025-09-25", "Sir Hammer DeRoburt Day"),

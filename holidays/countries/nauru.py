@@ -10,7 +10,8 @@
 #  Website: https://github.com/vacanza/holidays
 #  License: MIT (see LICENSE file)
 
-from holidays.groups import ChristianHolidays, InternationalHolidays
+from holidays.calendars.gregorian import JUN
+from holidays.groups import ChristianHolidays, InternationalHolidays, StaticHolidays
 from holidays.helpers import tr
 from holidays.observed_holiday_base import (
     ObservedHolidayBase,
@@ -19,7 +20,7 @@ from holidays.observed_holiday_base import (
 )
 
 
-class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
+class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays, StaticHolidays):
     """Nauru holidays.
 
     References:
@@ -27,6 +28,7 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
         * [Public Service Act 2016](https://web.archive.org/web/20250613095858/https://ronlaw.gov.nr/assets/docs/acts/2016/Public%20Service%20Act%202016_serv4.pdf)
         * [Nauru's Online Legal Database](https://web.archive.org/web/20250501021029/https://ronlaw.gov.nr/)
         * <https://web.archive.org/web/20250408012244/https://www.timeanddate.com/holidays/nauru/>
+        * [Remembrance Day](https://web.archive.org/web/20270101144338/https://www.nauru.gov.nr/media/206019/nauru_bulletin__10_18july2025__293_.pdf)
 
     Gazettes:
         * [Public Holidays 2019](https://web.archive.org/web/20250613095031/https://ronlaw.gov.nr/assets/docs/gazettes/2018/11/Gazette%20No.%20175%20(28%20November%202018).pdf)
@@ -34,9 +36,11 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
         * [Public Holidays 2022](https://web.archive.org/web/20250613102128/https://ronlaw.gov.nr/assets/docs/gazettes/2022/01/Gazette%20No.%207%20(6%20January%202022).pdf)
         * [Public Holidays 2023](https://web.archive.org/web/20250613101855/https://ronlaw.gov.nr/assets/docs/gazettes/2022/12/Gazette%20No.%20330%20(30%20December%202022).pdf)
         * [Public Holidays 2024](https://web.archive.org/web/20250613094703/https://ronlaw.gov.nr/assets/docs/gazettes/2024/01/Nauru%20Government%20Gazette,%20No.%2014%20(15%20January%202024).pdf)
+        * [Public Holidays 2026](https://web.archive.org/web/20270101144107/https://www.nauru.gov.nr/media/218544/gazette_07-26.pdf)
         * [RONPHOS Handover Day 2018](https://web.archive.org/web/20250613095226/https://ronlaw.gov.nr/assets/docs/gazettes/2018/06/Gazette%20No.%20102%20(29%20June%202018).pdf)
         * [Ibumin Earoeni Day 2019](https://web.archive.org/web/20250613095413/https://ronlaw.gov.nr/assets/docs/gazettes/2019/08/Gazette%20No.%20139%20(12%20August%202019).pdf)
         * [Sir Hammer DeRoburt Day 2020](https://web.archive.org/web/20250614102647/https://ronlaw.gov.nr/assets/docs/gazettes/2020/09/Gazette%20No.%20171%20(10%20September%202020).pdf)
+        * [Remembrance Day 2025](https://web.archive.org/web/20270101144150/https://www.nauru.gov.nr/media/205339/gazette-258-25.pdf)
     """
 
     country = "NR"
@@ -50,6 +54,7 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
     def __init__(self, *args, **kwargs):
         ChristianHolidays.__init__(self)
         InternationalHolidays.__init__(self)
+        StaticHolidays.__init__(self, NauruStaticHolidays)
         kwargs.setdefault("observed_rule", SAT_SUN_TO_NEXT_MON)
         super().__init__(*args, **kwargs)
 
@@ -84,6 +89,10 @@ class Nauru(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
 
         # Constitution Day.
         self._add_observed(self._add_holiday_may_17(tr("Constitution Day")))
+
+        if self._year >= 2026:
+            # Remembrance Day.
+            self._add_observed(self._add_holiday_jun_29(tr("Remembrance Day")))
 
         if self._year >= 2018:
             # RONPHOS Handover.
@@ -126,3 +135,10 @@ class NR(Nauru):
 
 class NRU(Nauru):
     pass
+
+
+class NauruStaticHolidays:
+    special_public_holidays = {
+        # Remembrance Day.
+        2025: (JUN, 30, tr("Remembrance Day")),
+    }
