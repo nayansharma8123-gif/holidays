@@ -1,0 +1,20 @@
+holidays/countries/nauru.py
+  h_19d26de7903b3a 13-14,23,31,39,43,57,93-96,138-144
+tests/countries/test_nauru.py
+  h_19d26de7903b3a 200-211,245,269
+holidays/locale/en_NR/LC_MESSAGES/NR.po
+  h_19d26de7903b3a 17,20-21,67-70
+holidays/locale/en_US/LC_MESSAGES/NR.po
+  h_19d26de7903b3a 17,20-21,67-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa0dceb9ad7d442630f290ae131437e03b06d650",
+  "prompts": {},
+  "humans": {
+    "h_19d26de7903b3a": {
+      "author": "Nayan Sharma <nayansharma8123@gmail.com>"
+    }
+  }
+}
